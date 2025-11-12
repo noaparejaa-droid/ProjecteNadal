@@ -3,3 +3,4 @@ Ha nascut un minyonet
 ros i blanquet, ros i blanquet
 Fum Fum Fum
 Afegim una estrofa per provar git diff
+estrofa afegida des de nova_branca 
